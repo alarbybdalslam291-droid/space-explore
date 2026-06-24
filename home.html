@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Space Explorer</title>
+<link rel="stylesheet" href="home.css">
+<style>
+
+</style>
+</head>
+<body>
+<canvas id="galaxy"></canvas>
+<div class="stars" id="stars"></div>
+
+<nav>
+    <div class="logo">🚀 Space Explorer</div>
+
+    <ul>
+        <li><a href="#">الرئيسية</a></li>
+        <li><a href="#">الكواكب</a></li>
+        <li><a href="#">الاختبار</a></li>
+      
+        
+    </ul>
+</nav>
+
+<section class="hero">
+
+<h1>استكشف <span>الفضاء</span></h1>
+
+<p>
+رحلة مذهلة عبر الكواكب والنجوم والمجرات.
+تعرف على أسرار الكون بطريقة تفاعلية واحترافية.
+</p>
+
+<button class="btn">
+ابدأ الرحلة
+</button>
+
+</section>
+
+<section class="planets">
+
+<h2 class="title">
+الكواكب المشهورة
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="planet earth"></div>
+<img src="earth.png" alt="الأرض" width="100">
+<h3>الأرض</h3>
+<p>موطن البشرية والكوكب الوحيد المعروف بوجود الحياة.</p>
+</div>
+
+<div class="card">
+<div class="planet mars"></div>
+<img src="mars.png" alt="المريخ" width="100">
+<h3>المريخ</h3>
+<p>الكوكب الأحمر وأحد أهم أهداف الاستكشاف الفضائي.</p>
+</div>
+
+<div class="card">
+<div class="planet jupiter"></div>
+<img src="juipter.png" alt="المشتري" width="100">
+<h3>المشتري</h3>
+<p>أكبر كواكب المجموعة الشمسية.</p>
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+
+
+
+<section class="solar-system">
+
+<h2 class="title">
+النظام الشمسي
+</h2>
+
+<div class="solar-container">
+
+<div class="sun"></div>
+
+<div class="orbit orbit1">
+    <div class="planet-small mercury"></div>
+</div>
+
+<div class="orbit orbit2">
+    <div class="planet-small venus"></div>
+</div>
+
+<div class="orbit orbit3">
+    <div class="planet-small earth2"></div>
+</div>
+
+<div class="orbit orbit4">
+    <div class="planet-small mars2"></div>
+</div>
+
+</div>
+
+</section>
+<section class="rocket-section">
+
+    <h2 class="title">محاكي إطلاق الصاروخ</h2>
+
+    <div class="rocket-area">
+
+        <div id="rocket" class="rocket">
+           <div id="rocket" class="rocket">
+    <img src="rocket.png" width="120">
+</div>
+        </div>
+
+        <div id="countdown" class="countdown">
+            جاهز للإطلاق
+        </div>
+
+        <button id="launchBtn" class="btn">
+            إطلاق الصاروخ
+        </button>
+
+    </div>
+
+</section>
+<section class="quiz-section">
+
+    <h2 class="title">اختبار الفضاء</h2>
+
+    <div class="quiz-box">
+
+        <h3 id="question"></h3>
+
+        <div id="answers"></div>
+
+        <button id="nextBtn" class="btn">
+            السؤال التالي
+        </button>
+
+        <h2 id="result"></h2>
+
+    </div>
+
+</section>
+
+<section class="achievements">
+
+<h2 class="title">الإنجازات</h2>
+
+<div id="achievementBox"></div>
+
+</section>
+</footer>
+
+
+<script src="home.js"></script>
+
+<div id="planetInfo" class="planet-info">
+
+<h2 id="planetTitle"></h2>
+
+<p id="planetText"></p>
+
+<button onclick="closePlanet()">
+إغلاق
+</button>
+
+</div>
+<section class="counter">
+
+<h2>
+عدد الزيارات
+</h2>
+
+<h1 id="visitorCount">
+0
+</h1>
+
+</section>
+</body>
+</html>
